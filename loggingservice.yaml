@@ -633,7 +633,7 @@ components:
         - type: object
           required:
             - sdp
-            - mediaLabal
+            - mediaLabel
             - direction
           properties:
             sdp:
